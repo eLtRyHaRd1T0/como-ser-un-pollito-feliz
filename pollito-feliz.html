@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pollito Feliz</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            background-color: #ffeb3b;
+            font-family: Arial, sans-serif;
+        }
+        #pollito {
+            width: 200px;
+            animation: bounce 0.5s infinite;
+        }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateY(0);
+            }
+            40% {
+                transform: translateY(-20px);
+            }
+            60% {
+                transform: translateY(-10px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <img id="pollito" src="https://example.com/pollito.png" alt="Pollito Feliz">
+    <h1>¡Soy un pollito feliz!</h1>
+    <p>¡Tú también puedes!</p>
+</body>
+</html>
